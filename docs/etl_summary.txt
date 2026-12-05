@@ -1,0 +1,17 @@
+Source rows: 541909
+Removed exact duplicate rows: 5268
+Removed rows with missing product code/description: 1455
+Removed original orders that were later cancelled (matched): 2856
+Removed cancelled invoices (start with C): 9251
+Removed rows with quantity <= 0 or price <= 0: 1057
+Removed non-product codes (postage, fees, vouchers, manual): 2279
+Rows kept after cleaning: 519743
+Rows with unknown customer (kept): 131387
+Rows loaded in fact_sales: 519743
+Total revenue in fact_sales: 9859636.70
+Total revenue in cleaned data: 9859636.7
+Counts match: True
+Rows in dim_date: 305
+Rows in dim_product: 3795
+Rows in dim_customer: 4325
+Rows in dim_country: 38
